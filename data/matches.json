@@ -6126,5 +6126,751 @@
       "away_forfeit_gate": 0,
       "forfeit_gate": 437050
     }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 0,
+    "away_id": 9,
+    "home_goals": 4,
+    "away_goals": 2,
+    "home_formation": "4-3-3",
+    "away_formation": "3-5-2",
+    "home_strategy": "Balanced",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": true,
+    "goal_events": [
+      {
+        "minute": 4,
+        "side": "home",
+        "type": "Header",
+        "scorer": "Sami Sokol",
+        "scorer_position": "MF",
+        "scorer_id": "123"
+      },
+      {
+        "minute": 6,
+        "side": "away",
+        "type": "Corner Kick",
+        "scorer": "Ivan Bauer",
+        "scorer_position": "DF",
+        "scorer_id": "397"
+      },
+      {
+        "minute": 18,
+        "side": "home",
+        "type": "Free Kick",
+        "scorer": "Marco Mensah",
+        "scorer_position": "FW",
+        "scorer_id": "198"
+      },
+      {
+        "minute": 69,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Enzo Novak",
+        "scorer_position": "FW",
+        "scorer_id": "346"
+      },
+      {
+        "minute": 73,
+        "side": "away",
+        "type": "Corner Kick",
+        "scorer": "Omar Vidal",
+        "scorer_position": "DF",
+        "scorer_id": "219"
+      },
+      {
+        "minute": 76,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Sami Sato",
+        "scorer_position": "MF",
+        "scorer_id": "66"
+      }
+    ],
+    "home_health_multiplier": 1.0279,
+    "away_health_multiplier": 1.0,
+    "home_starters": [
+      "150",
+      "172",
+      "93",
+      "168",
+      "134",
+      "130",
+      "66",
+      "123",
+      "346",
+      "198",
+      "72"
+    ],
+    "away_starters": [
+      "22",
+      "132",
+      "219",
+      "397",
+      "387",
+      "67",
+      "47",
+      "73",
+      "355",
+      "110",
+      "211"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 11730,
+      "attendance_rate": 0.587,
+      "revenue": 351900,
+      "home_revenue": 305611,
+      "away_revenue": 46289,
+      "away_share_rate": 0.132
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 10,
+    "away_id": 8,
+    "home_goals": 3,
+    "away_goals": 0,
+    "forfeit": "away",
+    "forfeit_draw": false,
+    "home_formation": "3-5-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Defensive",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": false,
+    "forfeit_reason": {
+      "home": null,
+      "away": "Instructor ruling: forfeits remaining season games."
+    },
+    "goal_events": [
+      {
+        "minute": 45,
+        "side": "home",
+        "type": "Corner Kick",
+        "scorer": "Felix Bauer",
+        "scorer_position": "MF",
+        "scorer_id": "237"
+      },
+      {
+        "minute": 57,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Enzo Larsson",
+        "scorer_position": "MF",
+        "scorer_id": "118"
+      },
+      {
+        "minute": 86,
+        "side": "home",
+        "type": "Corner Kick",
+        "scorer": "Sami Santos",
+        "scorer_position": "MF",
+        "scorer_id": "149"
+      }
+    ],
+    "home_starters": [
+      "126",
+      "78",
+      "303",
+      "327",
+      "89",
+      "5",
+      "118",
+      "149",
+      "237",
+      "115",
+      "302"
+    ],
+    "away_starters": [
+      "54",
+      "324",
+      "160",
+      "356",
+      "32",
+      "319",
+      "284",
+      "16",
+      "193",
+      "274",
+      "81"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 8540,
+      "attendance_rate": 0.427,
+      "revenue": 256200,
+      "home_revenue": 256200,
+      "away_revenue": 0,
+      "away_share_rate": 0,
+      "away_forfeit_gate": 0,
+      "forfeit_gate": 256200
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 7,
+    "away_id": 11,
+    "home_goals": 3,
+    "away_goals": 0,
+    "forfeit": "away",
+    "forfeit_draw": false,
+    "home_formation": "4-4-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Balanced",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": false,
+    "forfeit_reason": {
+      "home": null,
+      "away": "Instructor ruling: forfeits remaining season games."
+    },
+    "goal_events": [
+      {
+        "minute": 15,
+        "side": "home",
+        "type": "Header",
+        "scorer": "Emil Fischer",
+        "scorer_position": "DF",
+        "scorer_id": "367"
+      },
+      {
+        "minute": 28,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Lars Duarte",
+        "scorer_position": "MF",
+        "scorer_id": "317"
+      },
+      {
+        "minute": 83,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Lars Duarte",
+        "scorer_position": "MF",
+        "scorer_id": "317"
+      }
+    ],
+    "home_starters": [
+      "39",
+      "272",
+      "360",
+      "367",
+      "244",
+      "317",
+      "377",
+      "398",
+      "209",
+      "141",
+      "189"
+    ],
+    "away_starters": [
+      "138",
+      "281",
+      "378",
+      "100",
+      "283",
+      "116",
+      "365",
+      "167",
+      "213",
+      "128",
+      "249"
+    ],
+    "gate": {
+      "price_tier": "Premium",
+      "price": 50,
+      "attendance": 10764,
+      "attendance_rate": 0.538,
+      "revenue": 538200,
+      "home_revenue": 538200,
+      "away_revenue": 0,
+      "away_share_rate": 0,
+      "away_forfeit_gate": 0,
+      "forfeit_gate": 538200
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 12,
+    "away_id": 6,
+    "home_goals": 3,
+    "away_goals": 0,
+    "forfeit": "away",
+    "forfeit_draw": false,
+    "home_formation": "5-3-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Balanced",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": false,
+    "forfeit_reason": {
+      "home": null,
+      "away": "Instructor ruling: forfeits remaining season games."
+    },
+    "goal_events": [
+      {
+        "minute": 9,
+        "side": "home",
+        "type": "Penalty Kick",
+        "scorer": "Lars Horvat",
+        "scorer_position": "FW",
+        "scorer_id": "373"
+      },
+      {
+        "minute": 28,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Tariq Kovac",
+        "scorer_position": "FW",
+        "scorer_id": "265"
+      },
+      {
+        "minute": 82,
+        "side": "home",
+        "type": "Penalty Kick",
+        "scorer": "Lars Horvat",
+        "scorer_position": "FW",
+        "scorer_id": "373"
+      }
+    ],
+    "home_starters": [
+      "304",
+      "396",
+      "24",
+      "187",
+      "95",
+      "347",
+      "261",
+      "8",
+      "243",
+      "373",
+      "265"
+    ],
+    "away_starters": [
+      "381",
+      "44",
+      "46",
+      "299",
+      "41",
+      "179",
+      "212",
+      "57",
+      "119",
+      "188",
+      "124"
+    ],
+    "gate": {
+      "price_tier": "Premium",
+      "price": 50,
+      "attendance": 10524,
+      "attendance_rate": 0.526,
+      "revenue": 526200,
+      "home_revenue": 526200,
+      "away_revenue": 0,
+      "away_share_rate": 0,
+      "away_forfeit_gate": 0,
+      "forfeit_gate": 526200
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 5,
+    "away_id": 13,
+    "home_goals": 3,
+    "away_goals": 0,
+    "forfeit": "away",
+    "forfeit_draw": false,
+    "home_formation": "3-5-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Balanced",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": false,
+    "forfeit_reason": {
+      "home": null,
+      "away": "no lineup submitted"
+    },
+    "goal_events": [
+      {
+        "minute": 28,
+        "side": "home",
+        "type": "Penalty Kick",
+        "scorer": "Nico Vidal",
+        "scorer_position": "FW",
+        "scorer_id": "293"
+      },
+      {
+        "minute": 41,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Bruno Ivanov",
+        "scorer_position": "MF",
+        "scorer_id": "25"
+      },
+      {
+        "minute": 69,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Hassan Moreno",
+        "scorer_position": "DF",
+        "scorer_id": "252"
+      }
+    ],
+    "home_starters": [
+      "269",
+      "230",
+      "252",
+      "92",
+      "25",
+      "62",
+      "182",
+      "268",
+      "315",
+      "31",
+      "293"
+    ],
+    "away_starters": [
+      "102",
+      "183",
+      "111",
+      "2",
+      "180",
+      "153",
+      "131",
+      "108",
+      "296",
+      "375"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 13972,
+      "attendance_rate": 0.699,
+      "revenue": 419160,
+      "home_revenue": 419160,
+      "away_revenue": 0,
+      "away_share_rate": 0,
+      "away_forfeit_gate": 0,
+      "forfeit_gate": 419160
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 14,
+    "away_id": 4,
+    "home_goals": 3,
+    "away_goals": 0,
+    "forfeit": "away",
+    "forfeit_draw": false,
+    "home_formation": "3-5-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Attacking",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": false,
+    "forfeit_reason": {
+      "home": null,
+      "away": "no lineup submitted"
+    },
+    "goal_events": [
+      {
+        "minute": 8,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Nikolai Suarez",
+        "scorer_position": "DF",
+        "scorer_id": "6"
+      },
+      {
+        "minute": 34,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Emil Rossi",
+        "scorer_position": "FW",
+        "scorer_id": "271"
+      },
+      {
+        "minute": 70,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Leon Nowak",
+        "scorer_position": "FW",
+        "scorer_id": "334"
+      }
+    ],
+    "home_starters": [
+      "341",
+      "391",
+      "6",
+      "323",
+      "288",
+      "194",
+      "75",
+      "38",
+      "343",
+      "271",
+      "334"
+    ],
+    "away_starters": [
+      "241",
+      "201",
+      "203",
+      "231",
+      "322",
+      "185",
+      "245",
+      "152",
+      "242",
+      "206",
+      "145"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 11430,
+      "attendance_rate": 0.572,
+      "revenue": 342900,
+      "home_revenue": 342900,
+      "away_revenue": 0,
+      "away_share_rate": 0,
+      "away_forfeit_gate": 0,
+      "forfeit_gate": 342900
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 3,
+    "away_id": 15,
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_formation": "3-5-2",
+    "away_formation": "4-3-3",
+    "home_strategy": "Attacking",
+    "away_strategy": "Balanced",
+    "home_submitted": true,
+    "away_submitted": true,
+    "goal_events": [
+      {
+        "minute": 17,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Yusuf Bauer",
+        "scorer_position": "FW",
+        "scorer_id": "310"
+      },
+      {
+        "minute": 32,
+        "side": "away",
+        "type": "Header",
+        "scorer": "Cesar Barros",
+        "scorer_position": "MF",
+        "scorer_id": "190"
+      },
+      {
+        "minute": 51,
+        "side": "home",
+        "type": "Strike",
+        "scorer": "Tariq Malik",
+        "scorer_position": "FW",
+        "scorer_id": "338"
+      }
+    ],
+    "home_health_multiplier": 1.0,
+    "away_health_multiplier": 1.0551,
+    "home_starters": [
+      "255",
+      "330",
+      "197",
+      "332",
+      "114",
+      "184",
+      "345",
+      "342",
+      "74",
+      "338",
+      "310"
+    ],
+    "away_starters": [
+      "295",
+      "165",
+      "246",
+      "309",
+      "27",
+      "190",
+      "174",
+      "88",
+      "374",
+      "218",
+      "146"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 8289,
+      "attendance_rate": 0.414,
+      "revenue": 248670,
+      "home_revenue": 215716,
+      "away_revenue": 32954,
+      "away_share_rate": 0.133
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 16,
+    "away_id": 2,
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_formation": "4-4-2",
+    "away_formation": "3-5-2",
+    "home_strategy": "Attacking",
+    "away_strategy": "Attacking",
+    "home_submitted": true,
+    "away_submitted": true,
+    "goal_events": [
+      {
+        "minute": 51,
+        "side": "away",
+        "type": "Corner Kick",
+        "scorer": "Bruno Wallin",
+        "scorer_position": "DF",
+        "scorer_id": "336"
+      }
+    ],
+    "home_health_multiplier": 1.0528,
+    "away_health_multiplier": 1.0,
+    "home_starters": [
+      "361",
+      "105",
+      "210",
+      "266",
+      "135",
+      "178",
+      "258",
+      "51",
+      "314",
+      "12",
+      "181"
+    ],
+    "away_starters": [
+      "64",
+      "336",
+      "313",
+      "117",
+      "37",
+      "161",
+      "297",
+      "85",
+      "175",
+      "166",
+      "308"
+    ],
+    "gate": {
+      "price_tier": "Standard",
+      "price": 30,
+      "attendance": 17124,
+      "attendance_rate": 0.856,
+      "revenue": 513720,
+      "home_revenue": 446127,
+      "away_revenue": 67593,
+      "away_share_rate": 0.132
+    }
+  },
+  {
+    "round": 9,
+    "stage": "regular",
+    "home_id": 1,
+    "away_id": 17,
+    "home_goals": 0,
+    "away_goals": 3,
+    "forfeit": "home",
+    "forfeit_draw": false,
+    "home_formation": "4-4-2",
+    "away_formation": "4-4-2",
+    "home_strategy": "Balanced",
+    "away_strategy": "Balanced",
+    "home_submitted": false,
+    "away_submitted": true,
+    "forfeit_reason": {
+      "home": "no lineup submitted",
+      "away": null
+    },
+    "goal_events": [
+      {
+        "minute": 7,
+        "side": "away",
+        "type": "Corner Kick",
+        "scorer": "Tomas Larsson",
+        "scorer_position": "DF",
+        "scorer_id": "202"
+      },
+      {
+        "minute": 17,
+        "side": "away",
+        "type": "Penalty Kick",
+        "scorer": "Youssef Osei",
+        "scorer_position": "FW",
+        "scorer_id": "228"
+      },
+      {
+        "minute": 36,
+        "side": "away",
+        "type": "Header",
+        "scorer": "Pavel Barros",
+        "scorer_position": "FW",
+        "scorer_id": "214"
+      }
+    ],
+    "home_starters": [
+      "82",
+      "394",
+      "223",
+      "55",
+      "171",
+      "256",
+      "3",
+      "125",
+      "20",
+      "122",
+      "216"
+    ],
+    "away_starters": [
+      "49",
+      "195",
+      "107",
+      "76",
+      "202",
+      "94",
+      "61",
+      "238",
+      "353",
+      "214",
+      "228"
+    ],
+    "gate": {
+      "price_tier": null,
+      "price": 0,
+      "attendance": 0,
+      "attendance_rate": 0,
+      "revenue": 0,
+      "home_revenue": 0,
+      "away_revenue": 37300,
+      "away_share_rate": 0,
+      "home_forfeit_gate": 0,
+      "away_forfeit_gate": 37300,
+      "forfeit_gate": 248670
+    }
   }
 ]
