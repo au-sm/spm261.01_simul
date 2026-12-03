@@ -217,7 +217,7 @@ footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color
       <span class="section-note">draft money left, revenue booked, and cash on hand &mdash; per team</span>
     </div>
     <div class="table-scroll">
-      <table>
+      <table id="team-budgets">
         <thead>
           <tr>
             <th>Team</th>
@@ -226,7 +226,7 @@ footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color
             <th>Cap Room</th>
             {revenue_header_cells}
             <th class="num">Medical Spend</th>
-            <th class="num sortable" id="sort-cash" role="button" tabindex="0" title="Click to sort by cash available">Cash Available <span class="sort-arrow">&#8597;</span></th>
+            <th class="num">Cash Available</th>
           </tr>
         </thead>
         <tbody>{team_rows_html}</tbody>
@@ -240,19 +240,32 @@ footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color
 
 <script>
 (function(){{
-  var th=document.getElementById('sort-cash'); if(!th) return;
-  var tbody=th.closest('table').tBodies[0], col=th.cellIndex, desc=true;
-  function val(tr){{ var t=tr.cells[col].textContent.replace(/\u2212/g,'-'); var n=parseFloat(t.replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n; }}
-  function sort(){{
-    var rows=Array.prototype.slice.call(tbody.rows);
-    rows.sort(function(a,b){{ return desc ? val(b)-val(a) : val(a)-val(b); }});
-    rows.forEach(function(r){{ tbody.appendChild(r); }});
-    th.querySelector('.sort-arrow').innerHTML = desc ? '&#9660;' : '&#9650;';
-    th.setAttribute('aria-sort', desc ? 'descending' : 'ascending');
-    desc=!desc;
+  var table=document.getElementById('team-budgets'); if(!table) return;
+  var tbody=table.tBodies[0], ths=table.tHead.rows[0].cells, state={{col:-1,desc:true}};
+  function key(tr,col){{
+    var td=tr.cells[col], bar=td.querySelector('.cap-bar-fill');
+    if(bar) return parseFloat(bar.style.width)||0;
+    var t=td.textContent.trim().replace(/\u2212/g,'-');
+    if(/^-?\$?-?[0-9,.]+%?$/.test(t)) {{ var n=parseFloat(t.replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n; }}
+    return t.toLowerCase();
   }}
-  th.addEventListener('click',sort);
-  th.addEventListener('keydown',function(e){{ if(e.key==='Enter'||e.key===' '){{ e.preventDefault(); sort(); }} }});
+  function sortBy(col){{
+    var isText = typeof key(tbody.rows[0],col)==='string';
+    var desc = state.col===col ? !state.desc : !isText;   // numbers: high->low first; text: A->Z first
+    var rows=Array.prototype.slice.call(tbody.rows);
+    rows.sort(function(a,b){{ var x=key(a,col), y=key(b,col), r = isText ? String(x).localeCompare(String(y)) : x-y; return desc ? -r : r; }});
+    rows.forEach(function(r){{ tbody.appendChild(r); }});
+    for(var k=0;k<ths.length;k++){{ ths[k].querySelector('.sort-arrow').innerHTML='&#8597;'; ths[k].removeAttribute('aria-sort'); }}
+    ths[col].querySelector('.sort-arrow').innerHTML = desc ? '&#9660;' : '&#9650;';
+    ths[col].setAttribute('aria-sort', desc ? 'descending' : 'ascending');
+    state={{col:col,desc:desc}};
+  }}
+  Array.prototype.forEach.call(ths,function(th,col){{
+    th.classList.add('sortable'); th.setAttribute('role','button'); th.tabIndex=0; th.title='Click to sort';
+    th.insertAdjacentHTML('beforeend',' <span class="sort-arrow">&#8597;</span>');
+    th.addEventListener('click',function(){{ sortBy(col); }});
+    th.addEventListener('keydown',function(e){{ if(e.key==='Enter'||e.key===' '){{ e.preventDefault(); sortBy(col); }} }});
+  }});
 }})();
 </script>
 <footer>{config["league_name"]} &middot; budget dashboard &mdash; Cap Used from data/players.csv, Cash Available from data/team_finances.json</footer>
