@@ -163,6 +163,9 @@ tbody tr:hover{{background:var(--paper);}}
 .cap-bar{{height:8px;border-radius:4px;background:var(--paper);border:1px solid var(--line);overflow:hidden;}}
 .cap-bar-fill{{height:100%;background:var(--accent);}}
 .table-scroll{{overflow-x:auto;}}
+thead th.sortable{{cursor:pointer;user-select:none;}}
+thead th.sortable:hover,thead th.sortable:focus{{text-decoration:underline;outline:none;}}
+.sort-arrow{{font-size:11px;opacity:.85;}}
 
 footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color:var(--muted);font-size:12px;font-family:"IBM Plex Mono",monospace;}}
 {NAV_CSS}
@@ -223,7 +226,7 @@ footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color
             <th>Cap Room</th>
             {revenue_header_cells}
             <th class="num">Medical Spend</th>
-            <th class="num">Cash Available</th>
+            <th class="num sortable" id="sort-cash" role="button" tabindex="0" title="Click to sort by cash available">Cash Available <span class="sort-arrow">&#8597;</span></th>
           </tr>
         </thead>
         <tbody>{team_rows_html}</tbody>
@@ -235,6 +238,23 @@ footer{{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;color
   </section>
 </div>
 
+<script>
+(function(){{
+  var th=document.getElementById('sort-cash'); if(!th) return;
+  var tbody=th.closest('table').tBodies[0], col=th.cellIndex, desc=true;
+  function val(tr){{ var t=tr.cells[col].textContent.replace(/\u2212/g,'-'); var n=parseFloat(t.replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n; }}
+  function sort(){{
+    var rows=Array.prototype.slice.call(tbody.rows);
+    rows.sort(function(a,b){{ return desc ? val(b)-val(a) : val(a)-val(b); }});
+    rows.forEach(function(r){{ tbody.appendChild(r); }});
+    th.querySelector('.sort-arrow').innerHTML = desc ? '&#9660;' : '&#9650;';
+    th.setAttribute('aria-sort', desc ? 'descending' : 'ascending');
+    desc=!desc;
+  }}
+  th.addEventListener('click',sort);
+  th.addEventListener('keydown',function(e){{ if(e.key==='Enter'||e.key===' '){{ e.preventDefault(); sort(); }} }});
+}})();
+</script>
 <footer>{config["league_name"]} &middot; budget dashboard &mdash; Cap Used from data/players.csv, Cash Available from data/team_finances.json</footer>
 </body>
 </html>'''
