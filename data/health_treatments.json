@@ -1463,6 +1463,78 @@
    "treatment": "recovery",
    "submitted_at": "2026-12-02T02:10:40.153Z",
    "cost": 50000
+  },
+  {
+   "id": "2|10|148|2026-12-08T18:15:13.409Z",
+   "team_id": "2",
+   "round": 10,
+   "player_id": "148",
+   "player_name": "Jonas Adamu",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-08T18:15:13.409Z",
+   "injured_until_before": 11,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "2|10|186|2026-12-08T18:15:40.853Z",
+   "team_id": "2",
+   "round": 10,
+   "player_id": "186",
+   "player_name": "Stefan Almeida",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-08T18:15:40.853Z",
+   "cost": 125000
+  },
+  {
+   "id": "2|10|264|2026-12-08T18:16:04.851Z",
+   "team_id": "2",
+   "round": 10,
+   "player_id": "264",
+   "player_name": "Hassan Santos",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-08T18:16:04.851Z",
+   "cost": 125000
+  },
+  {
+   "id": "2|10|297|2026-12-08T18:16:37.223Z",
+   "team_id": "2",
+   "round": 10,
+   "player_id": "297",
+   "player_name": "Tomas Osei",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-08T18:16:37.223Z",
+   "cost": 125000
+  },
+  {
+   "id": "7|10|189|2026-12-08T18:43:07.372Z",
+   "team_id": "7",
+   "round": 10,
+   "player_id": "189",
+   "player_name": "Rui Duarte",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-08T18:43:07.372Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|10|367|2026-12-08T18:43:31.821Z",
+   "team_id": "7",
+   "round": 10,
+   "player_id": "367",
+   "player_name": "Emil Fischer",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-08T18:43:31.821Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|10|224|2026-12-08T18:43:47.794Z",
+   "team_id": "7",
+   "round": 10,
+   "player_id": "224",
+   "player_name": "Igor Krause",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-08T18:43:47.794Z",
+   "cost": 50000
   }
  ],
  "voided": [],
@@ -1478,9 +1550,10 @@
   "15": 2500000,
   "10": 350000,
   "11": 250000,
-  "7": 225000,
+  "7": 375000,
   "13": 75000,
-  "6": 75000
+  "6": 75000,
+  "2": 750000
  },
  "boosts": {
   "3": {
@@ -1869,6 +1942,29 @@
     "levels": 1
    },
    "317": {
+    "levels": 1
+   }
+  },
+  "10": {
+   "148": {
+    "set": "Average"
+   },
+   "186": {
+    "levels": 2
+   },
+   "264": {
+    "levels": 2
+   },
+   "297": {
+    "levels": 2
+   },
+   "189": {
+    "levels": 1
+   },
+   "367": {
+    "levels": 1
+   },
+   "224": {
     "levels": 1
    }
   }
