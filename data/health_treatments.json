@@ -1535,6 +1535,18 @@
    "treatment": "recovery",
    "submitted_at": "2026-12-08T18:43:47.794Z",
    "cost": 50000
+  },
+  {
+   "id": "9|10|132|2026-12-09T20:31:46.890Z",
+   "team_id": "9",
+   "round": 10,
+   "player_id": "132",
+   "player_name": "Emil Santos",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-09T20:31:46.890Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 375000
   }
  ],
  "voided": [],
@@ -1553,7 +1565,8 @@
   "7": 375000,
   "13": 75000,
   "6": 75000,
-  "2": 750000
+  "2": 750000,
+  "9": 375000
  },
  "boosts": {
   "3": {
@@ -1966,6 +1979,9 @@
    },
    "224": {
     "levels": 1
+   },
+   "132": {
+    "set": "Average"
    }
   }
  }
