@@ -1547,16 +1547,138 @@
    "injured_until_before": 10,
    "injured_until_after": 9,
    "cost": 375000
+  },
+  {
+   "id": "12|10|396|2026-12-10T01:26:57.106Z",
+   "team_id": "12",
+   "round": 10,
+   "player_id": "396",
+   "player_name": "Milan Reyes",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-10T01:26:57.106Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "12|10|347|2026-12-10T01:27:49.890Z",
+   "team_id": "12",
+   "round": 10,
+   "player_id": "347",
+   "player_name": "Rui Krause",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T01:27:49.890Z",
+   "cost": 125000
+  },
+  {
+   "id": "12|10|8|2026-12-10T01:28:33.598Z",
+   "team_id": "12",
+   "round": 10,
+   "player_id": "8",
+   "player_name": "Stefan Lindqvist",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T01:28:33.598Z",
+   "cost": 50000
+  },
+  {
+   "id": "12|10|243|2026-12-10T01:29:12.933Z",
+   "team_id": "12",
+   "round": 10,
+   "player_id": "243",
+   "player_name": "Luca Weber",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T01:29:12.933Z",
+   "cost": 50000
+  },
+  {
+   "id": "16|10|361|2026-12-10T04:21:21.710Z",
+   "team_id": "16",
+   "round": 10,
+   "player_id": "361",
+   "player_name": "Rafael Horvat",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:21:21.710Z",
+   "cost": 125000
+  },
+  {
+   "id": "16|10|105|2026-12-10T04:21:39.086Z",
+   "team_id": "16",
+   "round": 10,
+   "player_id": "105",
+   "player_name": "Youssef Kucera",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:21:39.086Z",
+   "cost": 125000
+  },
+  {
+   "id": "16|10|210|2026-12-10T04:22:50.588Z",
+   "team_id": "16",
+   "round": 10,
+   "player_id": "210",
+   "player_name": "Yusuf Braga",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:22:50.588Z",
+   "cost": 125000
+  },
+  {
+   "id": "16|10|258|2026-12-10T04:23:41.398Z",
+   "team_id": "16",
+   "round": 10,
+   "player_id": "258",
+   "player_name": "Youssef Petrov",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:23:41.398Z",
+   "cost": 125000
+  },
+  {
+   "id": "5|10|252|2026-12-10T04:58:24.756Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "252",
+   "player_name": "Hassan Moreno",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:58:24.756Z",
+   "cost": 125000
+  },
+  {
+   "id": "5|10|268|2026-12-10T04:58:49.390Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "268",
+   "player_name": "Pavel Berg",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:58:49.390Z",
+   "cost": 125000
+  },
+  {
+   "id": "5|10|62|2026-12-10T04:59:02.296Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "62",
+   "player_name": "Adrian Silva",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T04:59:02.296Z",
+   "cost": 125000
+  },
+  {
+   "id": "5|10|59|2026-12-10T05:00:00.767Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "59",
+   "player_name": "Amara Braga",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T05:00:00.767Z",
+   "cost": 125000
   }
  ],
  "voided": [],
  "team_spend": {
   "8": 1175000,
   "1": 1075000,
-  "5": 2425000,
-  "12": 3525000,
+  "5": 2925000,
+  "12": 4125000,
   "0": 625000,
-  "16": 2125000,
+  "16": 2625000,
   "14": 1850000,
   "17": 175000,
   "15": 2500000,
@@ -1982,6 +2104,42 @@
    },
    "132": {
     "set": "Average"
+   },
+   "396": {
+    "set": "Average"
+   },
+   "347": {
+    "levels": 2
+   },
+   "8": {
+    "levels": 1
+   },
+   "243": {
+    "levels": 1
+   },
+   "361": {
+    "levels": 2
+   },
+   "105": {
+    "levels": 2
+   },
+   "210": {
+    "levels": 2
+   },
+   "258": {
+    "levels": 2
+   },
+   "252": {
+    "levels": 2
+   },
+   "268": {
+    "levels": 2
+   },
+   "62": {
+    "levels": 2
+   },
+   "59": {
+    "levels": 2
    }
   }
  }
