@@ -1669,6 +1669,128 @@
    "treatment": "sports_science",
    "submitted_at": "2026-12-10T05:00:00.767Z",
    "cost": 125000
+  },
+  {
+   "id": "16|11|361|2026-12-10T15:27:09.261Z",
+   "team_id": "16",
+   "round": 11,
+   "player_id": "361",
+   "player_name": "Rafael Horvat",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T15:27:09.261Z",
+   "cost": 125000
+  },
+  {
+   "id": "16|11|135|2026-12-10T15:27:50.638Z",
+   "team_id": "16",
+   "round": 11,
+   "player_id": "135",
+   "player_name": "Nikolai Reyes",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T15:27:50.638Z",
+   "cost": 125000
+  },
+  {
+   "id": "16|11|181|2026-12-10T15:28:23.912Z",
+   "team_id": "16",
+   "round": 11,
+   "player_id": "181",
+   "player_name": "Felix Berg",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T15:28:23.912Z",
+   "cost": 50000
+  },
+  {
+   "id": "16|11|105|2026-12-10T15:28:47.226Z",
+   "team_id": "16",
+   "round": 11,
+   "player_id": "105",
+   "player_name": "Youssef Kucera",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T15:28:47.226Z",
+   "cost": 125000
+  },
+  {
+   "id": "14|11|343|2026-12-10T15:30:58.716Z",
+   "team_id": "14",
+   "round": 11,
+   "player_id": "343",
+   "player_name": "Kwame Almeida",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-10T15:30:58.716Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "14|11|391|2026-12-10T15:31:12.998Z",
+   "team_id": "14",
+   "round": 11,
+   "player_id": "391",
+   "player_name": "Tomas Toure",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T15:31:12.998Z",
+   "cost": 125000
+  },
+  {
+   "id": "14|11|392|2026-12-10T15:31:26.726Z",
+   "team_id": "14",
+   "round": 11,
+   "player_id": "392",
+   "player_name": "Youssef Suarez",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-10T15:31:26.726Z",
+   "cost": 125000
+  },
+  {
+   "id": "14|11|271|2026-12-10T15:31:36.653Z",
+   "team_id": "14",
+   "round": 11,
+   "player_id": "271",
+   "player_name": "Emil Rossi",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T15:31:36.653Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|11|360|2026-12-10T19:05:20.138Z",
+   "team_id": "7",
+   "round": 11,
+   "player_id": "360",
+   "player_name": "Mateo Ivanov",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T19:05:20.138Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|11|272|2026-12-10T19:05:35.032Z",
+   "team_id": "7",
+   "round": 11,
+   "player_id": "272",
+   "player_name": "Stefan Malik",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T19:05:35.032Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|11|235|2026-12-10T19:05:51.935Z",
+   "team_id": "7",
+   "round": 11,
+   "player_id": "235",
+   "player_name": "Nikolai Ferreira",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T19:05:51.935Z",
+   "cost": 50000
+  },
+  {
+   "id": "7|11|189|2026-12-10T19:06:04.211Z",
+   "team_id": "7",
+   "round": 11,
+   "player_id": "189",
+   "player_name": "Rui Duarte",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-10T19:06:04.211Z",
+   "cost": 50000
   }
  ],
  "voided": [],
@@ -1678,13 +1800,13 @@
   "5": 2925000,
   "12": 4125000,
   "0": 625000,
-  "16": 2625000,
-  "14": 1850000,
+  "16": 3050000,
+  "14": 2225000,
   "17": 175000,
   "15": 2500000,
   "10": 350000,
   "11": 250000,
-  "7": 375000,
+  "7": 575000,
   "13": 75000,
   "6": 75000,
   "2": 750000,
@@ -2140,6 +2262,41 @@
    },
    "59": {
     "levels": 2
+   }
+  },
+  "11": {
+   "361": {
+    "levels": 2
+   },
+   "135": {
+    "levels": 2
+   },
+   "181": {
+    "levels": 1
+   },
+   "105": {
+    "levels": 2
+   },
+   "391": {
+    "levels": 2
+   },
+   "392": {
+    "levels": 2
+   },
+   "271": {
+    "levels": 1
+   },
+   "360": {
+    "levels": 1
+   },
+   "272": {
+    "levels": 1
+   },
+   "235": {
+    "levels": 1
+   },
+   "189": {
+    "levels": 1
    }
   }
  }
