@@ -1,7 +1,7 @@
 {
   "teams": {
     "0": {
-      "ticket_revenue": 1780777,
+      "ticket_revenue": 2215627,
       "sponsorship_revenue": 9400000,
       "tv_revenue": 800000,
       "sponsors_owned": [
@@ -125,7 +125,7 @@
       "local_tv_revenue": 1200000
     },
     "2": {
-      "ticket_revenue": 2364415,
+      "ticket_revenue": 2416660,
       "sponsorship_revenue": 13100000,
       "tv_revenue": 1300000,
       "sponsors_owned": [
@@ -187,7 +187,7 @@
       "local_tv_revenue": 977500
     },
     "3": {
-      "ticket_revenue": 433170,
+      "ticket_revenue": 769710,
       "sponsorship_revenue": 1300000,
       "tv_revenue": 800000,
       "sponsors_owned": [
@@ -211,7 +211,7 @@
       "local_tv_revenue": 850000
     },
     "5": {
-      "ticket_revenue": 2394527,
+      "ticket_revenue": 2762798,
       "sponsorship_revenue": 10300000,
       "tv_revenue": 1400000,
       "sponsors_owned": [
@@ -404,7 +404,7 @@
       "local_tv_revenue": 700000
     },
     "9": {
-      "ticket_revenue": 1960868,
+      "ticket_revenue": 2016647,
       "sponsorship_revenue": 12580000,
       "tv_revenue": 800000,
       "sponsors_owned": [
@@ -466,7 +466,7 @@
       "local_tv_revenue": 1100000
     },
     "10": {
-      "ticket_revenue": 1539826,
+      "ticket_revenue": 1796876,
       "sponsorship_revenue": 8730000,
       "tv_revenue": 800000,
       "sponsors_owned": [
@@ -669,7 +669,7 @@
       "local_tv_revenue": 1000000
     },
     "14": {
-      "ticket_revenue": 1427163,
+      "ticket_revenue": 1748123,
       "sponsorship_revenue": 11000000,
       "tv_revenue": 800000,
       "sponsors_owned": [
@@ -731,7 +731,7 @@
       "local_tv_revenue": 1190000
     },
     "15": {
-      "ticket_revenue": 1759551,
+      "ticket_revenue": 1793473,
       "sponsorship_revenue": 10890000,
       "tv_revenue": 1600000,
       "sponsors_owned": [
@@ -793,7 +793,7 @@
       "local_tv_revenue": 977500
     },
     "16": {
-      "ticket_revenue": 2517009,
+      "ticket_revenue": 2908137,
       "sponsorship_revenue": 16800000,
       "tv_revenue": 2300000,
       "sponsors_owned": [
@@ -855,7 +855,7 @@
       "local_tv_revenue": 655500
     },
     "17": {
-      "ticket_revenue": 1432912,
+      "ticket_revenue": 1460252,
       "sponsorship_revenue": 0,
       "tv_revenue": 800000,
       "sponsors_owned": [],
