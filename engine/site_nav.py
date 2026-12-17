@@ -56,6 +56,10 @@ NAV_CSS = '''
 '''
 
 
+# every link (menu + page content, incl. links added later) opens in a new tab
+NEWTAB_JS = r'''<script>/* every link opens in a new tab so students never lose unsaved work */(function(){function f(r){(r||document).querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href')||'';if(h.charAt(0)==='#'||/^(javascript|mailto|tel):/i.test(h)||a.hasAttribute('download'))return;a.target='_blank';a.rel='noopener'})}f();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){f()});new MutationObserver(function(){f()}).observe(document.documentElement,{childList:true,subtree:true})})();</script>'''
+
+
 def render_nav(active_key):
     parts = []
     for key, label, url in PAGES:
@@ -65,4 +69,4 @@ def render_nav(active_key):
     return f'''<nav class="sm-nav">
     <span class="sm-brand">SPM261.01 SOCCER LEAGUE</span>
     {links}
-  </nav>'''
+  </nav>''' + NEWTAB_JS
